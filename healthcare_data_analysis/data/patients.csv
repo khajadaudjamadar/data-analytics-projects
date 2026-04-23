@@ -1,0 +1,21 @@
+patient_id,age,gender,city,diagnosis,doctor_name,admission_date,discharge_date,bill_amount,insurance_provider
+P001,45,Female,Delhi,Diabetes,Dr. Sharma,2025-01-03,2025-01-07,24000,Apollo
+P002,60,Male,Mumbai,Hypertension,Dr. Nair,2025-01-05,2025-01-10,31000,Star Health
+P003,29,Female,Bengaluru,Asthma,Dr. Reddy,2025-01-09,2025-01-11,17000,HDFC Ergo
+P004,52,Male,Chennai,Cardiac Issue,Dr. Menon,2025-01-12,2025-01-18,54000,Apollo
+P005,38,Female,Pune,Diabetes,Dr. Sharma,2025-01-15,2025-01-19,26000,Max Bupa
+P006,67,Male,Delhi,Arthritis,Dr. Arora,2025-01-20,2025-01-26,33000,Star Health
+P007,41,Female,Kolkata,Migraine,Dr. Sen,2025-02-01,2025-02-03,12000,HDFC Ergo
+P008,56,Male,Mumbai,Hypertension,Dr. Nair,2025-02-04,2025-02-09,29500,Apollo
+P009,33,Female,Bengaluru,Asthma,Dr. Reddy,2025-02-10,2025-02-14,18000,Max Bupa
+P010,47,Male,Chennai,Diabetes,Dr. Sharma,2025-02-13,2025-02-17,25000,Apollo
+P011,64,Female,Pune,Cardiac Issue,Dr. Menon,2025-02-20,2025-02-27,61000,Star Health
+P012,58,Male,Delhi,Arthritis,Dr. Arora,2025-02-22,2025-02-28,34500,HDFC Ergo
+P013,36,Female,Kolkata,Migraine,Dr. Sen,2025-03-03,2025-03-05,13500,Apollo
+P014,72,Male,Mumbai,Hypertension,Dr. Nair,2025-03-07,2025-03-12,32000,Star Health
+P015,49,Female,Bengaluru,Diabetes,Dr. Sharma,2025-03-10,2025-03-15,27500,Max Bupa
+P016,55,Male,Chennai,Cardiac Issue,Dr. Menon,2025-03-13,2025-03-19,58500,Apollo
+P017,31,Female,Pune,Asthma,Dr. Reddy,2025-03-20,2025-03-22,16500,HDFC Ergo
+P018,62,Male,Delhi,Arthritis,Dr. Arora,2025-03-24,2025-03-30,36000,Star Health
+P019,44,Female,Kolkata,Migraine,Dr. Sen,2025-04-02,2025-04-04,14000,Max Bupa
+P020,53,Male,Mumbai,Diabetes,Dr. Sharma,2025-04-05,2025-04-10,29000,Apollo

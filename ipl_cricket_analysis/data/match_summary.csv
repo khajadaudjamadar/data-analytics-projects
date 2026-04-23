@@ -1,0 +1,13 @@
+match_id,season,date,team1,team2,venue,toss_winner,toss_decision,winner,win_by_runs,win_by_wickets,player_of_match
+1,2024,2024-03-22,CSK,RCB,Chennai,RCB,field,CSK,6,0,Mustafizur Rahman
+2,2024,2024-03-23,PBKS,DC,Mohali,PBKS,field,PBKS,0,4,Sam Curran
+3,2024,2024-03-23,KKR,SRH,Kolkata,SRH,field,KKR,4,0,Andre Russell
+4,2024,2024-03-24,RR,LSG,Jaipur,RR,bat,RR,20,0,Sanju Samson
+5,2024,2024-03-24,GT,MI,Ahmedabad,MI,field,GT,6,0,Sai Sudharsan
+6,2024,2024-03-25,RCB,PBKS,Bengaluru,RCB,field,RCB,0,4,Virat Kohli
+7,2024,2024-03-27,SRH,MI,Hyderabad,MI,field,SRH,31,0,Abhishek Sharma
+8,2024,2024-03-29,CSK,GT,Chennai,GT,field,CSK,63,0,Shivam Dube
+9,2024,2024-03-31,DC,CSK,Visakhapatnam,DC,bat,DC,20,0,Khaleel Ahmed
+10,2024,2024-04-02,RR,RCB,Jaipur,RCB,field,RR,6,0,Jos Buttler
+11,2024,2024-04-03,KKR,DC,Kolkata,KKR,bat,KKR,106,0,Sunil Narine
+12,2024,2024-04-04,GT,PBKS,Ahmedabad,PBKS,field,PBKS,0,3,Shashank Singh
